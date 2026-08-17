@@ -40,20 +40,26 @@ permalink: /contact/
           
           <div class="contribution-section text-left">
             <h5>Contribute to This Website</h5>
+            <!-- CMS:section id=get_involved_contribute_to_this_website -->
             <p>
               Want to help improve the OnStove tool, documentation, or share your research? We welcome external contributions to this project!
             </p>
+            <!-- /CMS:section -->
             <h6>How to contribute:</h6>
+            <!-- CMS:section id=get_involved_how_to_contribute -->
             <ul class="contribution-steps">
               <li>Fork the repository: <a href="https://github.com/Open-Source-Spatial-Clean-Cooking-Tool" target="_blank">github.com/Open-Source-Spatial-Clean-Cooking-Tool</a></li>
               <li>Edit or add content (e.g. publications, case studies, capacity building activities)</li>
               <li>Submit a pull request</li>
               <li>A site administrator will review and approve your contribution</li>
             </ul>
+            <!-- /CMS:section -->
+            <!-- CMS:section id=get_involved_how_to_contribute_2 -->
             <p class="text-muted">
               This website exists to grow a self-sustaining open-source community for clean cooking access — open to all.  
               Let’s make sure your work is visible and contributes to the global transition to sustainable energy.
             </p>
+            <!-- /CMS:section -->
           </div>
         </div>
       </div>

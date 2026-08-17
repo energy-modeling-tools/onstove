@@ -11,28 +11,35 @@ permalink: /applications/
   </div>
 
   <div class="applications-content text-left">
+    <!-- CMS:section id=application_onstove_applications -->
     <p class="lead mb-4">
       <em>‘OnStove’</em> is a fundamental building block for a wide range of applications across government, industry, and academia. 
       Several examples include:
     </p>
+    <!-- /CMS:section -->
 
     <div class="applications-grid">
 
       <!-- Governments -->
       <div class="application-category">
         <h3 class="category-title">Governments</h3>
+        <!-- CMS:section id=application_governments -->
         <p>
           OnStove has supported clean cooking transition plans in Nepal and Kenya as part of collaborations with the Clean Cooking Alliance, 
           the World Resources Institute, the Kenyan Energy Ministry, and Nepal’s Alternative Energy Promotion Center (AEPC).
         </p>
+        <!-- /CMS:section -->
       </div>
 
       <!-- Industry and Think Tanks -->
       <div class="application-category">
         <h3 class="category-title">Industry and Think Tanks</h3>
+        <!-- CMS:section id=application_industry_and_think_tanks -->
         <p>
           OnStove has been used by international organizations to inform clean cooking access strategies:
         </p>
+        <!-- /CMS:section -->
+        <!-- CMS:section id=application_industry_and_think_tanks_2 -->
         <ul class="application-list">
           <li>
             <a href="https://www.iea.org/reports/a-vision-for-clean-cooking-access-for-all" target="_blank">
@@ -57,11 +64,13 @@ permalink: /applications/
             </a>
           </li>
         </ul>
+        <!-- /CMS:section -->
       </div>
 
       <!-- Academia -->
       <div class="application-category">
         <h3 class="category-title">Academia</h3>
+        <!-- CMS:section id=application_academia -->
         <ul class="application-list">
           <li>
             <a href="https://doi.org/10.1038/s41893-022-01039-8" target="_blank">
@@ -85,6 +94,7 @@ permalink: /applications/
             </a>
           </li>
         </ul>
+        <!-- /CMS:section -->
       </div>
 
     </div>
@@ -94,7 +104,9 @@ permalink: /applications/
 <section class="container-lg p-responsive py-4 py-md-6 my-lg-6">
   <div class="recommended-reading">
     <h2 class="alt-h2 text-center mb-4">Recommended Reading</h2>
+    <!-- CMS:section id=application_recommended_reading -->
     <p class="text-center mb-5">For a broader analysis of applications and advancements in OSeMOSYS, see the following peer-reviewed publications:</p>
+    <!-- /CMS:section -->
 
     <div class="publications-list">
       {% for publication in site.data.publications %}

@@ -16,11 +16,13 @@ permalink: /learning_capacity/
     <!-- E-Learning Section -->
     <div class="mt-3 animate-in">
       <h3 class="alt-h3 mt-3">📘 Open University Course on Geospatial Clean Cooking Access Modelling using OnStove</h3>
+      <!-- CMS:section id=learning_capacity_open_university_course_on_geospatial -->
       <p class="animate-in">
         In this course, you will learn about geospatial clean cooking modelling and how to build your own clean cooking transition scenarios using spatial data. 
         You will be introduced to <strong>OnStove</strong>—an open-source spatial clean cooking tool that identifies the best cooking solutions across any given area based on their costs and benefits. 
         You will learn how to create your own spatial repository, modify spatial datasets, calculate the net benefits of different cooking solutions, and visualize and present your results.
       </p>
+      <!-- /CMS:section -->
       <p class="animate-in">
         <a href="https://www.open.edu/openlearncreate/course/view.php?id=11724" target="_blank" class="btn btn-outline-primary sky-blue-accent d-block d-sm-inline-block px-1 px-md-3">
           Access the Course →
@@ -31,20 +33,24 @@ permalink: /learning_capacity/
     <!-- Interface / Kits (Future Features Placeholder) -->
     <div class="mt-5 animate-in">
       <h3 class="alt-h3 mt-3">📦 Upcoming Resources</h3>
+      <!-- CMS:section id=learning_capacity_upcoming_resources -->
       <ul class="animate-in">
         <li><strong>Starter Data Kits</strong> – Coming soon</li>
         <li><strong>Flatpack Program</strong> – Coming soon</li>
         <li><strong>Energy Modelling Community (YouTube Playlist)</strong> – Coming soon</li>
       </ul>
+      <!-- /CMS:section -->
     </div>
 
     <!-- EMP Section -->
     <div class="mt-5 animate-in">
       <h3 class="alt-h3 mt-3">🌍 Energy Modelling Platforms (EMPs)</h3>
+      <!-- CMS:section id=learning_capacity_energy_modelling_platforms_emps -->
       <p class="animate-in">
         OnStove has been part of the Energy Modelling Platform – Global (EMP-G) series since 2023, where it is taught as a spatial clean cooking modelling component. 
         Through EMPs, analysts and policymakers from around the world gain hands-on experience developing clean cooking transition scenarios and sharing results through Zenodo and conference presentations.
       </p>
+      <!-- /CMS:section -->
     </div>
 
     <!-- EMP Events Section -->
